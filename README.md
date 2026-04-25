@@ -1,6 +1,6 @@
 # Hi, I'm Pragya Singh 👋
 
-Software Engineer (B.Tech CSE @ KIIT) with experience at Dell Technologies.  
+Software Engineer (B.Tech CSE @ KIIT) with experience at DELL TECHNOLOGIES.  
 Focused on building scalable backend systems, API-driven workflows, and real-world applications.
 
 ---
@@ -14,7 +14,7 @@ Focused on building scalable backend systems, API-driven workflows, and real-wor
 ---
 
 ## 💼 Experience
-**Dell Technologies – Software Engineer Intern**
+**DELL TECHNOLOGIES – Software Engineer Intern**
 - Built API-driven automation for security vulnerability remediation  
 - Reduced noisy data by **70%** using Regex-based filtering  
 - Developed microservices to auto-update dependencies (**90% less manual work**)  
